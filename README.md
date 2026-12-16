@@ -1,13 +1,9 @@
-<<<<<<< HEAD
-# codealpha_tasks
-Machine Learning and Deep Learning Internship Tasks
-=======
-# ColdAlpha Internship -- Machine Learning Projects
+# CodeAlpha Internship -- Machine Learning Projects
 
-Welcome to my ColdAlpha Internship Projects Repository!
+Welcome to my CodeAlpha Internship Projects Repository!
 
 This repository contains three Machine Learning and Deep Learning
-projects completed as part of my ColdAlpha Internship.
+projects completed as part of my CodeAlpha Internship.
 
 ## Projects
 
@@ -52,7 +48,7 @@ projects completed as part of my ColdAlpha Internship.
 
 ## Internship
 
-**Organization:** ColdAlpha\
+**Organization:** CodeAlpha\
 **Program:** Internship\
 **Projects:** 3
 
@@ -60,4 +56,3 @@ projects completed as part of my ColdAlpha Internship.
 
 Each project includes its implementation notebook, analysis, and
 relevant outputs.
->>>>>>> de6cf96 (Add all three CodeAlpha internship tasks)
